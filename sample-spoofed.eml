@@ -1,0 +1,21 @@
+Return-Path: <bounce-8831@mailer.example.org>
+Received: from mx.example.net (mx.example.net [198.51.100.7])
+	by mailbox.example.net (Postfix) with ESMTPS id 91AB22
+	for <user@example.net>; Sun, 20 Dec 2026 11:40:12 +0000 (UTC)
+Received: from unknown (unknown [203.0.113.77])
+	by mx.example.net (Postfix) with SMTP id 9Z8Y7X
+	for <user@example.net>; Sun, 20 Dec 2026 09:12:44 +0000 (UTC)
+Authentication-Results: mx.example.net;
+	spf=fail smtp.mailfrom=mailer.example.org;
+	dkim=none;
+	dmarc=fail header.from=example.com
+From: "Example Bank Security" <security@example.com>
+Reply-To: verify@mailer.example.org
+To: user@example.net
+Subject: Action required: verify your account within 24 hours
+Date: Sun, 20 Dec 2026 10:58:00 +0000
+Message-ID: <8831.9f2@mailer.example.org>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<p>Your account will be suspended. <a href="https://example.org/verify">Verify now</a>.</p>

@@ -1,0 +1,13 @@
+Return-Path: <no-reply@example.com>
+Received: from mail.corp.example (mail.corp.example [10.10.0.25])
+	by mailbox.example.net (Postfix) with ESMTPS id 55AA11
+	for <user@example.net>; Mon, 21 Dec 2026 06:31:22 +0000 (UTC)
+Received: from app01.corp.example (app01.corp.example [10.10.0.31])
+	by mail.corp.example (Postfix) with ESMTP id 33BB77
+	for <user@example.net>; Mon, 21 Dec 2026 06:31:19 +0000 (UTC)
+Received-SPF: pass (example.com: domain of no-reply@example.com designates 198.51.100.30 as permitted sender)
+From: Example Notifications <no-reply@example.com>
+To: user@example.net
+Subject: Nightly job finished
+Date: Mon, 21 Dec 2026 06:31:18 +0000
+Message-ID: <nightly-20261221@example.com>

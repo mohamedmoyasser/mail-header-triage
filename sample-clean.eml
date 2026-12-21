@@ -1,0 +1,29 @@
+Return-Path: <billing@example.com>
+Received: from mx2.example.net (mx2.example.net [198.51.100.20])
+	by mailbox.example.net (Postfix) with ESMTPS id 4A1B2C
+	for <user@example.net>; Sun, 20 Dec 2026 08:12:05 +0000 (UTC)
+Received: from relay.example.com (relay.example.com [192.0.2.44])
+	by mx2.example.net (Postfix) with ESMTPS id 7F3D4E
+	for <user@example.net>; Sun, 20 Dec 2026 08:12:02 +0000 (UTC)
+Received: from app.example.com (app.example.com [10.0.4.11])
+	by relay.example.com (Postfix) with ESMTPS id 5C6D7E
+	for <user@example.net>; Sun, 20 Dec 2026 08:12:01 +0000 (UTC)
+Authentication-Results: mx2.example.net;
+	spf=pass smtp.mailfrom=example.com;
+	dkim=pass header.d=example.com header.s=mail;
+	dmarc=pass header.from=example.com
+Received-SPF: pass (example.com: domain of billing@example.com designates 192.0.2.44 as permitted sender)
+From: "Example Billing" <billing@example.com>
+To: user@example.net
+Subject: Invoice 4471 for December
+Date: Sun, 20 Dec 2026 08:12:00 +0000
+Message-ID: <4a1b2c3d-77e1@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello,
+
+Your December invoice (4471) is available in the customer portal.
+
+Regards,
+Example Billing
